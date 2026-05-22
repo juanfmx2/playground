@@ -281,7 +281,7 @@ bower_components/
 *.nar
 
 # Maven
-target/
+# (target/ is also covered in the Rust section above)
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
@@ -320,7 +320,7 @@ vendor/
 # Go test binary
 *.test
 
-# Go coverage profile
+# Go coverage profile / C compiled output
 *.out
 
 # Go module download cache (usually in GOPATH, but just in case)
@@ -330,7 +330,7 @@ go.sum.bak
 # Rust
 ###############################################################################
 
-# Cargo build output
+# Cargo build output (also covers Maven's target/ – both are build dirs)
 target/
 
 # Cargo lock (uncomment to ignore for libraries)
@@ -342,7 +342,6 @@ target/
 
 *.o
 *.a
-*.out
 *.gch
 *.pch
 *.d
@@ -381,7 +380,6 @@ tmp/
 storage/
 public/packs/
 public/packs-test/
-node_modules/
 
 ###############################################################################
 # PHP / Composer
@@ -567,7 +565,6 @@ $RECYCLE.BIN/
 *.lnk
 
 # Linux
-*~
 .fuse_hidden*
 .directory
 .Trash-*
@@ -576,8 +573,6 @@ $RECYCLE.BIN/
 ###############################################################################
 # Docker / Containers
 ###############################################################################
-
-.dockerignore
 
 ###############################################################################
 # Terraform / Infrastructure-as-Code
@@ -608,10 +603,13 @@ terraform.rc
 *.pfx
 *.crt
 *.cer
-secrets.*
-*secret*
-*credential*
-*password*
+secrets.json
+secrets.yaml
+secrets.yml
+.secrets
+.env.local
+.env.production
+.env.*.local
 
 # Archives
 *.7z
